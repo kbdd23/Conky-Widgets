@@ -65,7 +65,7 @@ Everything has a default, and only one value is strictly required.
 
 ## Colors and layout
 
-- `#00AA00` is the primary green, used by the clock, the system monitor, the network, disk, packages, battery, weather and process widgets.
+- `#00AA00` is the primary color, used by the clock, the system monitor, the network, disk, packages, battery, weather and process widgets. This can be change in any moment to the color that you most like.
 - `#009900` is a darker green, used by the three data widgets (goals, pending, grades) to separate "your information" from "machine information".
 - Background is fully transparent (ARGB value 0) over a black desktop, with borders drawn in the same green as the text.
 - Typography is DejaVu Sans Mono throughout (size 8 for grades, 9 for most widgets, 10 for the clock header and weather, 44 bold for the time).
@@ -82,4 +82,15 @@ The project is written in Spanish (variable names, comments inside the widgets a
 - `python3 init.py --only weather` (limits the run to a single widget).
 - `python3 init.py --instalar --yes` (copies the widgets to `~/.config/conky`, backs up what it overwrites, preserves existing `data.txt` files and writes the autostart entries).
 
+## How it looks
+
 <img width="1354" height="705" alt="imagen" src="https://github.com/user-attachments/assets/694b28df-d923-4443-8bec-13001555d397" />
+
+---
+
+## Base Wallpaper
+
+**Made by myself, the color can be changed to any color you like**
+
+<img width="1031" height="579" alt="circuitgreen_background" src="https://github.com/user-attachments/assets/4bc74f9a-c98b-47e8-948f-ffc81b2f9f3b" />
+
