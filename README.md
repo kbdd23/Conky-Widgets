@@ -1,9 +1,11 @@
 # Conky-Widgets
-A pack of useful information widgets.
+A pack of useful productivity information widgets.
 
 ---
 
-This is a compilation of different independently conky widgets.
+This is a compilation of different independently but inter-connected conky widgets that i made to myself. Helps tracking down a lot of productivity and machine information quickly.
+
+## Apps
 
 -**Clock**: Date & Time + UTC+0 state
 
@@ -44,6 +46,8 @@ This is a compilation of different independently conky widgets.
 - **Goals** (every second): countdown with days, hours, minutes and seconds. Expired goals are removed and the previous file is kept as a backup. A date that cannot be parsed is shown with `?` instead of being discarded.
 - **Grades** (every 30 seconds): academic grades aligned on the right, padded with `*` until the expected number of evaluations is reached.
 - **Weather** (every ten minutes): a Meteored page scraped for temperature and humidity, with a sun or moon drawn in ASCII depending on the hour.
+
+**Important note:** The widgets were though to fit in a wallpaper in a 1366x768 resolution screen, Expect troubles in resolution, can be fixed by changing manually the dimensions on every widget.
 
 ## Data files
 
