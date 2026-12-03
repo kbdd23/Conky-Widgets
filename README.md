@@ -31,6 +31,11 @@ This is a compilation of different independently but inter-connected conky widge
 
 -**Weather**: Climatic information
 
+## How it looks
+
+<img width="1354" height="705" alt="imagen" src="https://github.com/user-attachments/assets/694b28df-d923-4443-8bec-13001555d397" />
+
+---
 
 ## Widgets in detail
 
@@ -85,10 +90,6 @@ The project is written in Spanish (variable names, comments inside the widgets a
 - `python3 init.py --check` (prints how many widgets still need attention and exits with code 1 if there are any, useful for scripting).
 - `python3 init.py --only weather` (limits the run to a single widget).
 - `python3 init.py --instalar --yes` (copies the widgets to `~/.config/conky`, backs up what it overwrites, preserves existing `data.txt` files and writes the autostart entries).
-
-## How it looks
-
-<img width="1354" height="705" alt="imagen" src="https://github.com/user-attachments/assets/694b28df-d923-4443-8bec-13001555d397" />
 
 ---
 
