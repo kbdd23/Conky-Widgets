@@ -95,7 +95,7 @@ The project is written in Spanish (variable names, comments inside the widgets a
 
 ## Base Wallpaper
 
-**Made by myself, the color can be changed to any color you like**
+**Made by myself, the color can be changed to any color you like if you re-color it**
 
 <img width="1031" height="579" alt="circuitgreen_background" src="https://github.com/user-attachments/assets/4bc74f9a-c98b-47e8-948f-ffc81b2f9f3b" />
 
